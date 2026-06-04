@@ -1,0 +1,6 @@
+{
+  "name": "Margakshat",
+  "description": "Margakshat is an AI-powered road damage platform connecting citizens, municipalities, and contractors with live GIS maps, automated severity assessment, and voice chatbot support.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

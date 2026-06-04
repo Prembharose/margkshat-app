@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  background-color: #F1F5F9;
+  font-family: var(--font-sans);
+}
+
+/* Custom card and widget presets matching requested Bento Grid aesthetics */
+.bento-card {
+  background-color: #ffffff;
+  border-radius: 1.5rem; /* rounded-3xl */
+  border: 1px solid #E2E8F0; /* slate-200 */
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05); /* shadow-sm */
+  padding: 1.25rem;
+}
+
+.bento-card-dark {
+  background-color: #0F172A; /* slate-900 */
+  border-radius: 1.5rem;
+  padding: 1.25rem;
+  color: #ffffff;
+}
+
+.bento-card-orange {
+  background-color: #F97316; /* orange-500 */
+  border-radius: 1.5rem;
+  padding: 1.25rem;
+  color: #ffffff;
+}
+
+.bento-card-gradient {
+  background-image: linear-gradient(to bottom right, #4F46E5, #1D4ED8); /* Indigo-600 to Blue-700 */
+  border-radius: 1.5rem;
+  padding: 1.25rem;
+  color: #ffffff;
+}
